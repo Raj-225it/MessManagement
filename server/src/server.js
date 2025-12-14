@@ -4,7 +4,7 @@ const cors = require('cors')
 const morgan = require('morgan')
 const helmet = require('helmet')
 const cookieParser = require('cookie-parser')
-require('dotenv').config({ path: path.resolve(__dirname, '../../.env') })
+require('dotenv').config();
 
 const { connectDB } = require('./config/db')
 const healthRouter = require('./routes/health')
